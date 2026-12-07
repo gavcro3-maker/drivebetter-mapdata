@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "deg": 0.02,
+  "originLat": -36,
+  "originLon": 112,
+  "built": "2026-12-07T05:18:11.594Z",
+  "tiles": 69018,
+  "megabytes": 271.1,
+  "ways": 164679,
+  "nodes": 13831,
+  "schoolZones": 6638,
+  "skippedSchoolZones": 0,
+  "guessedSchoolHours": 0,
+  "speedZones": 16094,
+  "skippedSpeedZones": 0,
+  "defaultSpeedZones": 53757,
+  "osmFile": "roads.geojsonseq",
+  "osmDate": "2026-12-07T00:57:54Z",
+  "credits": [
+    "Road data © OpenStreetMap contributors, available under the Open Database Licence (ODbL): openstreetmap.org/copyright",
+    "School zones and speed zones: Main Roads Western Australia, Legal Speed Zones, CC BY 4.0 (creativecommons.org/licenses/by/4.0), adapted (cut into tiles, sign texts turned into limits and hours). The Commissioner of Main Roads is the creator and owner of the data and Licenced Material, which is accessed pursuant to a Creative Commons (Attribution) Licence, which has a disclaimer of warranties and limitation of liability. The only enforceable source of speed zones is the road sign."
+  ]
+}

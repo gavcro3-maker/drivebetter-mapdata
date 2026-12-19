@@ -1,0 +1,14 @@
+{
+  "files": {
+    "schoolzones.geojson": {
+      "fetched": "2026-12-07T05:18:11.594Z",
+      "source": "last good copy",
+      "features": 6638
+    },
+    "speedzones.geojson": {
+      "fetched": "2026-12-07T05:18:11.594Z",
+      "source": "last good copy",
+      "features": 16094
+    }
+  }
+}

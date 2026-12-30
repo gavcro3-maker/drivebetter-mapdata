@@ -1,0 +1,14 @@
+{
+  "files": {
+    "schoolzones.geojson": {
+      "fetched": "2026-12-30T19:32:59.349Z",
+      "source": "open data portal",
+      "features": 6638
+    },
+    "speedzones.geojson": {
+      "fetched": "2026-12-30T19:33:33.792Z",
+      "source": "open data portal",
+      "features": 69851
+    }
+  }
+}
